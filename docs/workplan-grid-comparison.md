@@ -10,7 +10,7 @@ workplan of November 2026 with its current status, including the later decisions
 
 ## Status in short
 
-- **Ready:** the InfoEx tables, AvAPro v3 on xsnow, and 5 of the 8 hexagon and grid runs for 2025/26.
+- **Ready:** the InfoEx tables, AvAPro v3 on xsnow, and SNOWPACK for 6 of the 8 hexagon and grid runs of 2025/26.
 - **Behind plan:** the rerun was due on 19 Dec and the InfoEx data in xsnow form on 12 Dec.
 - **Not started:** the paper 1 analysis code. It was meant to be written before the rerun, so that January is for
   analysis and writing.
@@ -32,7 +32,7 @@ avalanche activity and danger ratings. **Paper 2** validates the AvAPro avalanch
 
 | | Description | Runs daily 2026/27 | Rerun 2025/26 |
 |---|---|---|---|
-| GRID | One point per HRDPS 2.5 km cell | yes | Whistler done, Rogers Pass running, Banff and MWHS to do |
+| GRID | One point per HRDPS 2.5 km cell | yes | Whistler done, Rogers Pass without AvAPro, Banff and MWHS to do |
 | HEX50 | 15 km hexagons × 3 elevation bands, median weather | yes | done, all four operations |
 | SP-STN | Station simulation, gaps filled with HRDPS | yes | to do |
 | SP-HRDPS | One point with HRDPS averaged over the operation | no | to do |
@@ -47,7 +47,7 @@ avalanche activity and danger ratings. **Paper 2** validates the AvAPro avalanch
 | M1 | Toolchain frozen and documented | 1 Dec | Partly: runs use fixed recipes; no freeze documented |
 | M2 | AvAPro v3 on xsnow | 12 Dec | Done, running daily. See the note below |
 | M3 | InfoEx data in xsnow form | 12 Dec | Partly: tables built, xsnow form open |
-| M4 | Rerun 2025/26, all configurations | 19 Dec | Partly: 5 of 8 hexagon and grid runs |
+| M4 | Rerun 2025/26, all configurations | 19 Dec | Partly: 6 of 8 hexagon and grid runs with SNOWPACK, 5 with AvAPro |
 | M5 | Paper 1 analyses A1–A8 | mid Jan 2027 | Open |
 | M6 | Paper 1 first draft | end Jan 2027 | Open |
 | M7 | Paper 1 full draft | end Apr 2027 | Open |
@@ -62,8 +62,7 @@ avalanche activity and danger ratings. **Paper 2** validates the AvAPro avalanch
 - [ ] **Partly:** rerun 2025/26 with one set of settings
     - [x] HRDPS weather for the whole season prepared (1 Sep 2025 to 31 May 2026)
     - [x] Hexagons: Rogers Pass, MWHS, Whistler, Banff
-    - [x] Grid: Whistler
-    - [ ] Grid: Rogers Pass (running on 22 Dec)
+    - [x] Grid: Whistler, Rogers Pass
     - [ ] Grid: Banff, MWHS
     - [ ] Stations and SP-HRDPS
 - [ ] Inventory: period, versions, settings and computing cost per run
@@ -84,6 +83,7 @@ avalanche activity and danger ratings. **Paper 2** validates the AvAPro avalanch
 - [x] Avalanche days defined
 - [x] Observation effort per day
 - [ ] **Partly:** weak layer table. Layers and dates are listed, but not yet matched to the model layers
+- [x] Local dashboard to look at the validation data
 - [ ] Rule for days without a new assessment
 - [ ] Convert to xsnow form
 - [ ] Short note on data quality and decisions
@@ -135,7 +135,7 @@ avalanche activity and danger ratings. **Paper 2** validates the AvAPro avalanch
 
 ## Next steps
 
-1. Finish the rerun: Rogers Pass, Banff and MWHS grids, then the single points.
+1. Finish the rerun: AvAPro for the Rogers Pass grid, the Banff and MWHS grids, then the single points.
 2. Settle D12 and D13, because they decide whether the finished runs can be kept.
 3. Start the analysis code with Rogers Pass.
 4. Convert the InfoEx tables to xsnow form.

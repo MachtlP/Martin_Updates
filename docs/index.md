@@ -14,7 +14,7 @@ simulation grid changes the simulated snowpack, its stability and the avalanche 
 |---|---|---|
 | Daily operation 2026/27 | **Running** for 4 operations × grid, hexagons and stations | Keep stable |
 | AvAPro v3 (avalanche problems on xsnow) | **Running** daily, experimental | Validate against InfoEx; settle the natural / triggered rules |
-| Rerun of season 2025/26 | **In progress:** hexagons and Whistler grid done, Rogers Pass grid running | Banff and MWHS grids, single points |
+| Rerun of season 2025/26 | **In progress:** hexagons and Whistler grid done, Rogers Pass grid without AvAPro | AvAPro for Rogers Pass, Banff and MWHS grids, single points |
 | InfoEx validation tables 2025/26 | **Built** for all 4 operations | Convert to xsnow form |
 | Paper 1 analyses | **Not started** | Analysis code, then A1–A8 in January |
 
@@ -30,8 +30,8 @@ Details and milestones: [III. Workplan Grid Comparison](workplan-grid-comparison
 | [mwhs.snowpackbc.com](https://mwhs.snowpackbc.com) | Mike Wiegele Heliskiing only | Area site |
 | [whistler.snowpackbc.com](https://whistler.snowpackbc.com) | Whistler only | Area site |
 
-The three area sites still show the older avalanche problem panel. The local research dashboards are on
-[II. Local Research Mode](local-research.md).
+The three area sites still show the older avalanche problem panel. The local dashboards, including
+the InfoEx validation dashboard, are on [II. Local Research Mode](local-research.md).
 
 ## Documentation
 

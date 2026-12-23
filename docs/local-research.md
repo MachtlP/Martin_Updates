@@ -17,6 +17,8 @@ The full chain also runs on Martin's Mac, separate from AWS. Nothing done here c
 
 The dashboard links only work on that Mac, with Docker running.
 
+A third local dashboard shows the [InfoEx validation data](#infoex-validation-dashboard).
+
 ## Where we are
 
 **Current season:** all 12 nodes last ran for 27 Nov 2026. The scripts have changed since then, so the next run is also
@@ -26,7 +28,7 @@ a test.
 
 | Operation | Hexagons | Grid | Stations |
 |---|---|---|---|
-| Rogers Pass | done | running, 22 Dec | to do |
+| Rogers Pass | done | SNOWPACK done, AvAPro to do | to do |
 | MWHS | done | to do | to do |
 | Whistler | done | done | to do |
 | Banff | done | to do | to do |
@@ -94,6 +96,30 @@ bash ~/awsome/hist2526_tools/web_hist.sh start
 A hexagon node took 8 to 16 min for SNOWPACK. The Whistler grid took 90 min, plus about 2 h for AvAPro. The Whistler
 grid is stored on a disk image, `hist2526_grid`, which must be mounted.
 
+## InfoEx validation dashboard
+
+A map page with the InfoEx danger ratings, avalanche problems and avalanche observations of 2025/26, day by day for each
+operation. It is what the 2025/26 rerun will be compared with.
+
+**Open it:** [localhost:8766](http://localhost:8766), after starting it with:
+
+```bash
+python3 -m http.server 8766 --bind 127.0.0.1 --directory ~/Documents/infoex/dashboard
+```
+
+The address leads straight to a day: `#<operation>/<date>/<view>`, for example `#glacier_n/2025-12-23/avalanches`.
+
+| Operation | Name in the address |
+|---|---|
+| Rogers Pass | `glacier_n` |
+| Banff | `banff_n` |
+| Whistler Blackcomb | `blackcomb` |
+| Mike Wiegele | `mike_wieg` |
+
+!!! warning "Confidential data"
+    InfoEx data must not be published. This dashboard stays on the Mac: `--bind 127.0.0.1` keeps it closed to other
+    computers on the network.
+
 ## Where is what
 
 | What | Current season | Rerun 2025/26 |
@@ -115,7 +141,7 @@ In each results folder:
 |---|---|
 | Grid comparison (paper 1) | `~/Documents/Projects_PhD/grid_config_validation/` |
 | AvAPro v3 | `~/Documents/Projects_PhD/avapro_jul26/` |
-| InfoEx tools and data | `~/Documents/infoex/` |
+| InfoEx tools and data | `~/Documents/infoex/` (validation dashboard: `dashboard/`) |
 
 ## Watch out
 
